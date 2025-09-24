@@ -1,0 +1,17 @@
+[
+  {
+    "company_name": "Example Insurance",
+    "filing_type": "Annual Statement",
+    "filing_date": "2023-03-30",
+    "document_url": "https://example.com/filings/2023_annual.pdf",
+    "state": "TX",
+    "active_or_historical": "active",
+    "filename": "2023_annual.pdf",
+    "filetype": "pdf",
+    "region": "DFW Area",
+    "phone_number": "214-555-1234",
+    "address": "123 Main St, Dallas, TX 75201",
+    "email": "info@example.com",
+    "notes": "Filed on time"
+  }
+]
